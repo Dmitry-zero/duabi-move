@@ -1,0 +1,24 @@
+*.DS_Store
+
+# Node / JS
+node_modules/
+dist/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Prisma generated client
+generated/
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+build/
+
+# IDE
+.idea/
+.vscode/
